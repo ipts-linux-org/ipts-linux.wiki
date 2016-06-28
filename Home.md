@@ -21,7 +21,7 @@ If above files are missing, please add them manually and link
 * ln -sf /lib/firmware/i915/skl_guc_ver4_3.bin /lib/firmware/i915/skl_guc_ver4.bin
 and reboot.
 
-_Best to check kernel logs if GuC FW loaded gracefully or not._
+**_Best to check kernel logs if GuC FW loaded gracefully or not._**
 
 For more information
 * [i915 firmwares](https://01.org/linuxgraphics/intel-linux-graphics-firmwares)
