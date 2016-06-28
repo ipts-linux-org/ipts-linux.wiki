@@ -28,10 +28,10 @@ _**Note: for current release we need GuC version v4.3 only. OTC website has GuC 
 ### User Space Components
 Intel Precise Touch uses Touch OpenCL kernel binaries provided by Touch Vendor. They are explained below table.
 
-1. Descriptor.bin: A HID descriptor file provided by vendor. The HID Driver appends the panel’s HID descriptor to information.
-2. iaPreciseTouchDescriptor.bin: A HID descriptor file. A bare minimum HID descriptor descripting the device. The HID Driver appends the panel’s HID descriptor to information.
-3. KernelSKL.bin: Touch Vendor provided OpenCL kernel includes touch algorithms.
-4. SFTConfig.bin: Touch Vendor provided configuration binary.
+1. **Descriptor.bin**: A HID descriptor file provided by vendor. The HID Driver appends the panel’s HID descriptor to information.
+2. **iaPreciseTouchDescriptor.bin**: A HID descriptor file. A bare minimum HID descriptor descripting the device. The HID Driver appends the panel’s HID descriptor to information.
+3. **KernelSKL.bin**: Touch Vendor provided OpenCL kernel includes touch algorithms.
+4. **SFTConfig.bin**: Touch Vendor provided configuration binary.
 
 Each Touch vendor runs different OpenCL kernels. So for different machines this files needs to be updated.
 On IPTS supported platforms these files can be extracted from Windows OS. These files are located in:
