@@ -13,11 +13,14 @@ We need to use specific GuC FW for IPTS, this FW comes within kernel repo within
 * ipts-linux/firmware/i915/skl_guc_ver4.bin
 * ipts-linux/firmware/i915/skl_guc_ver4_3.bin
 
-These files should end up in sysfs in the following location:
+These files should end up in rootfs in the following location:
 * /lib/firmware/i915/skl_guc_ver4.bin -> /lib/firmware/i915/skl_guc_ver4_3.bin
 * /lib/firmware/i915/skl_guc_ver4_3.bin
 
-If above files are missing, please add them manually and reboot.
+If above files are missing, please add them manually and link
+* ln -sf /lib/firmware/i915/skl_guc_ver4_3.bin /lib/firmware/i915/skl_guc_ver4.bin
+and reboot.
+
 _Best to check kernel logs if GuC FW loaded gracefully or not._
 
 For more information
@@ -40,9 +43,14 @@ On IPTS supported platforms these files can be extracted from Windows OS. These 
 
 _**So binary names explained above can be different on different systems but fundamentally we need this 4 files: Vendor descriptor, iaDescriptor, Vendor kernel, vendor configuration file.**_ 
 
-Kernel will look for these user space binaries in /itouch folder and to be able to try different vendor kernels using softlinks are safe:
+Kernel will look for these user space binaries in /itouch folder under specific names. 
+* /itouch/vendor_kernel_skl.bin
+* /itouch/integ_sft_cfg_skl.bin
+* /itouch/vendor_descriptor.bin
+* /itouch/integ_descriptor.bin
 
-* ln -sf /itouch/SKernelSKL.bin /itouch/vendor_kernel_skl.bin
+So to be able to try different vendor kernels using softlinks can be used as:
+* ln -sf /itouch/KernelSKL.bin /itouch/vendor_kernel_skl.bin
 * ln -sf /itouch/SFTConfig.bin /itouch/integ_sft_cfg_skl.bin
 * ln -sf /itouch/Descriptor.bin /itouch/vendor_descriptor.bin
 * ln -sf /itouch/iaPreciseTouchDescriptor.bin /itouch/integ_descriptor.bin 
