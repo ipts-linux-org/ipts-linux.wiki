@@ -33,7 +33,7 @@ Intel Precise Touch uses Touch OpenCL kernel binaries provided by Touch Vendor. 
 3. **KernelSKL.bin**: Touch Vendor provided OpenCL kernel includes touch algorithms.
 4. **SFTConfig.bin**: Touch Vendor provided configuration binary.
 
-Each Touch vendor runs different OpenCL kernels. So for different machines this files needs to be updated.
+Each Touch vendor runs different OpenCL kernels. So for different machines these files needs to be updated.
 On IPTS supported platforms these files can be extracted from Windows OS. These files are located in:
 
 **%Windir%\inf\PreciseTouch\**
