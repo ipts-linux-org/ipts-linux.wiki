@@ -8,6 +8,22 @@ Intel developed the HID Driver for Linux kernel for Intel Precise Touch. The dev
 $ make intelpt_defconfig
 Make sure “CONFIG_INTEL_MEI_ITOUCH=m” is set
 
+### Installing i915 GuC FW
+We need to use specific GuC FW for IPTS, this FW comes within kernel repo within the following directory:
+* ipts-linux/firmware/i915/skl_guc_ver4.bin
+* ipts-linux/firmware/i915/skl_guc_ver4_3.bin
+
+These files should end up in sysfs in the following location:
+* /lib/firmware/i915/skl_guc_ver4.bin -> /lib/firmware/i915/skl_guc_ver4_3.bin
+* /lib/firmware/i915/skl_guc_ver4_3.bin
+If above files are missing, please add them manually and reboot.
+Best to check kernel logs if GuC FW loaded gracefully or not.
+
+For more information
+* [i915 firmwares](https://01.org/linuxgraphics/intel-linux-graphics-firmwares)
+
+_**Note: for current release we need GuC version v4.3 only. OTC website has GuC v6.1 which will not work with this kernel!!**_
+
 ### User Space Components
 Intel Precise Touch uses Touch OpenCL kernel binaries provided by Touch Vendor. They are explained below table.
 
