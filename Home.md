@@ -6,7 +6,7 @@ Intel developed the HID Driver for Linux kernel for Intel Precise Touch. The dev
 
 ### Kernel Compile instructions
 $ make intelpt_defconfig
-* Make sure “CONFIG_INTEL_MEI_ITOUCH=m” is set
+* Make sure “CONFIG_INTEL_MEI_ITOUCH=m” is set, after this regular kernel compile instructions can be followed.
 
 ### Installing i915 GuC FW
 We need to use specific GuC FW for IPTS, this FW comes within kernel repo within the following directory:
