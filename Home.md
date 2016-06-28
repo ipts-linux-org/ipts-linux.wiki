@@ -24,10 +24,11 @@ On IPTS supported platforms these files can be extracted from Windows OS. These 
 _**So binary names explained above can be different on different systems but fundamentally we need this 4 files: Vendor descriptor, iaDescriptor, Vendor kernel, vendor configuration file.**_ 
 
 Kernel will look for these user space binaries in /itouch folder, to be able to try different vendor kernels using softlinks are safe:
-ln -sf /itouch/SKernelSKL.bin /itouch/vendor_kernel_skl.bin
-ln -sf /itouch/SFTConfig.bin /itouch/integ_sft_cfg_skl.bin
-ln -sf /itouch/Descriptor.bin /itouch/vendor_descriptor.bin
-ln -sf /itouch/iaPreciseTouchDescriptor.bin /itouch/integ_descriptor.bin 
+
+* ln -sf /itouch/SKernelSKL.bin /itouch/vendor_kernel_skl.bin
+* ln -sf /itouch/SFTConfig.bin /itouch/integ_sft_cfg_skl.bin
+* ln -sf /itouch/Descriptor.bin /itouch/vendor_descriptor.bin
+* ln -sf /itouch/iaPreciseTouchDescriptor.bin /itouch/integ_descriptor.bin 
 
 ### Open Issues
 
