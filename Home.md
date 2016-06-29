@@ -62,3 +62,27 @@ When RC6 is disabled, we observed some screen fragmentation but when RC6 is enab
 ### Fixed issues
 
 Previously reported screen fragmentation issue is fixed by enabling RC6 in this release. After Display off and on iTouch stops working.
+
+### Reporting a new issue
+
+When you observe an issue please report it with following information:
+
+1. Explanation of the use case, s.a.: system was in sleep, screen was off and issue happened after I resume the system touch stopped working or I was running a graphics application and touch stopped.
+2. Please try to provide exact steps to reproduce the issue.
+3. When you have exact steps to reproduce the issue please enable IPTS debug logs:
+
+* in drivers/misc/itouch/itouch.h enable the following definitions
+
+\#define DEBUGITOUCH  for Enable General iTouch debug
+
+\#define DEBUG_PTOUCH for Enable iTouch ME debug thread
+
+\#define DEBUG_THREAD_SLEEP 100
+
+\#define DUMP_BUF for Dump buffers if debug thread enabled
+
+\#define DUMP_BYTES_OF_BUF 128 Specifies how many bytes of buf to Dump
+
+And try to reproduce the issue again, collect the kernel logs and include into bug report.
+
+_**Note: Keep in mind debug logs can we extensive and might impact the performance.**_
