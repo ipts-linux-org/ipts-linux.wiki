@@ -42,7 +42,7 @@ On IPTS supported platforms these files can be extracted from Windows OS. These 
 
 **%Windir%\inf\PreciseTouch\**
 
-_**Binary names explained above can be different on different systems but fundamentally we need this 4 files: Vendor descriptor, IA Descriptor, Vendor kernel, vendor configuration file.**_ 
+_**Binary names explained above can be different on different systems but fundamentally we need these 4 files: Vendor descriptor, IA Descriptor, Vendor kernel, vendor configuration file.**_ 
 
 Kernel will look for these user space binaries in /itouch folder under specific names. 
 * /itouch/vendor_kernel_skl.bin
