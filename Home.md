@@ -73,15 +73,15 @@ When you observe an issue please report it with following information:
 
 * in drivers/misc/itouch/itouch.h enable the following definitions
 
-\#define DEBUGITOUCH  for Enable General iTouch debug
+**\#define DEBUGITOUCH**  for Enable General iTouch debug
 
-\#define DEBUG_PTOUCH for Enable iTouch ME debug thread
+**\#define DEBUG_PTOUCH** for Enable iTouch ME debug thread
 
-\#define DEBUG_THREAD_SLEEP 100 to specify how often the debug thread resumes, smaller number has performance impact but provides more granular data
+**\#define DEBUG_THREAD_SLEEP 100** to specify how often the debug thread resumes, smaller number has performance impact but provides more granular data
 
-\#define DUMP_BUF for Dump buffers if debug thread enabled
+**\#define DUMP_BUF** for Dump buffers if debug thread enabled
 
-\#define DUMP_BYTES_OF_BUF 128 Specifies how many bytes of buf to Dump
+**\#define DUMP_BYTES_OF_BUF 128** Specifies how many bytes of buf to Dump
 
 And try to reproduce the issue again, collect the kernel logs and include into bug report.
 
