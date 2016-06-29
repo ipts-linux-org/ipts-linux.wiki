@@ -19,6 +19,7 @@ These files should end up in rootfs in the following location:
 
 If above files are missing, please add them manually and link
 * ln -sf /lib/firmware/i915/skl_guc_ver4_3.bin /lib/firmware/i915/skl_guc_ver4.bin
+
 and reboot.
 
 **_Best to check kernel logs if GuC FW loaded gracefully or not._**
@@ -41,7 +42,7 @@ On IPTS supported platforms these files can be extracted from Windows OS. These 
 
 **%Windir%\inf\PreciseTouch\**
 
-_**So binary names explained above can be different on different systems but fundamentally we need this 4 files: Vendor descriptor, iaDescriptor, Vendor kernel, vendor configuration file.**_ 
+_**Binary names explained above can be different on different systems but fundamentally we need this 4 files: Vendor descriptor, IA Descriptor, Vendor kernel, vendor configuration file.**_ 
 
 Kernel will look for these user space binaries in /itouch folder under specific names. 
 * /itouch/vendor_kernel_skl.bin
