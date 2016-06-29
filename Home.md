@@ -77,7 +77,7 @@ When you observe an issue please report it with following information:
 
 \#define DEBUG_PTOUCH for Enable iTouch ME debug thread
 
-\#define DEBUG_THREAD_SLEEP 100
+\#define DEBUG_THREAD_SLEEP 100 to specify how often the debug thread resumes, smaller number has performance impact but provides more granular data
 
 \#define DUMP_BUF for Dump buffers if debug thread enabled
 
