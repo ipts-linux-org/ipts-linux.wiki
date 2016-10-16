@@ -58,11 +58,13 @@ So to be able to try different vendor kernels using softlinks can be used as:
 
 ### Open Issues
 
-When RC6 is disabled, we observed some screen fragmentation but when RC6 is enabled this issue goes away.
+No Open issues at the moment.
 
 ### Fixed issues
 
 Previously reported screen fragmentation issue is fixed by enabling RC6 in this release. After Display off and on iTouch stops working.
+
+With updating Mesa 11.2 or above the screen fragmentation issue cannot be reproduced.
 
 ### Reporting a new issue
 
